@@ -7,7 +7,6 @@
 Building production web systems, constraint-based ML schedulers, and hackathon prototypes.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/jasdeep-kashyap)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/jasdeep_kashyap/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jasdeep-kashyap)
 
 </div>
@@ -27,14 +26,7 @@ Building production web systems, constraint-based ML schedulers, and hackathon p
       <sub>Self-taught PHP, MySQL &amp; Cashfree API from scratch.</sub><br/><br/>
       <code>PHP</code> <code>MySQL</code>
     </td>
-    <td width="25%" align="center" valign="top">
-      <img src="[https://img.shields.io/badge/02-1ST_HACKATHON-6366f1?style=for-the-badge](https://img.shields.io/badge/02-1ST_HACKATHON-6366f1?style=for-the-badge)" /><br/><br/>
-      <img src="[https://placehold.co/320x180/1e1b4b/a5b4fc.png?text=ANNAPURNA](https://placehold.co/320x180/1e1b4b/a5b4fc.png?text=ANNAPURNA)" alt="Annapurna Hackathon" width="180" /><br/><br/>
-      <strong>Annapurna</strong><br/>
-      <sub>First hackathon participation; rapid prototyping under deadlines.</sub><br/><br/>
-      <code>Rapid Prototype</code>
-    </td>
-    <td width="25%" align="center" valign="top">
+      <td width="25%" align="center" valign="top">
       <img src="[https://img.shields.io/badge/03-2ND_HACKATHON-10b981?style=for-the-badge](https://img.shields.io/badge/03-2ND_HACKATHON-10b981?style=for-the-badge)" /><br/><br/>
       <a href="[https://carbotrace.vercel.app/](https://carbotrace.vercel.app/)">
         <img src="./HACKOUT-26.png" alt="CarboTrace" width="180" />
@@ -45,7 +37,7 @@ Building production web systems, constraint-based ML schedulers, and hackathon p
     </td>
     <td width="25%" align="center" valign="top">
       <img src="[https://img.shields.io/badge/04-APPLIED_ML-f59e0b?style=for-the-badge](https://img.shields.io/badge/04-APPLIED_ML-f59e0b?style=for-the-badge)" /><br/><br/>
-      <img src="[https://placehold.co/320x180/0f172a/fbbf24.png?text=ML+SCHEDULER](https://placehold.co/320x180/0f172a/fbbf24.png?text=ML+SCHEDULER)" alt="College Scheduling System" width="180" /><br/><br/>
+      <img src="./CMS.png" width="180" /><br/><br/>
       <strong>College Scheduler</strong><br/>
       <sub>Constraint + ML timetable engine; targeting DotSlash 10.0.</sub><br/><br/>
       <code>Python</code> <code>ML</code>
