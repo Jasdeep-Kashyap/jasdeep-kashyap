@@ -19,10 +19,10 @@ Building production web systems, constraint-based ML schedulers, and hackathon p
   <tr>
     <td width="33%" align="center" valign="top">
       <img src="https://img.shields.io/badge/01-FOUNDATIONS-0284c7?style=flat-square" /><br/><br/>
-      <a href="https://jasdeep.infinityfree.io/">
+      <a href="https://restaurantmenu.infinityfree.io/">
         <img src="./RMS.png" alt="Restaurant Management System" width="100%" />
       </a><br/><br/>
-      <a href="https://jasdeep.infinityfree.io/">
+      <a href="https://restaurantmenu.infinityfree.io/">
         <img src="https://img.shields.io/badge/LAUNCH_SITE-0284c7?style=for-the-badge" alt="Launch Restaurant System" />
       </a><br/><br/>
       <strong>Restaurant System</strong><br/>
