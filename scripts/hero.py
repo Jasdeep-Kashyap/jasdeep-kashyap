@@ -5,6 +5,7 @@ Never hand-edit the SVG; edit the tokens here and re-run.
 Animation is CSS, not SMIL, so `prefers-reduced-motion` can actually switch it
 off -- CSS cannot disable SMIL, which would make a reduced-motion claim a lie.
 """
+import html
 from pathlib import Path
 
 OUT = Path(__file__).resolve().parents[1] / "assets" / "hero.svg"
@@ -50,9 +51,16 @@ def lights() -> str:
 
 
 def build() -> str:
-    alt = f"{NAME} — {CALLSIGN}. Full-stack web systems, constraint solvers, and hackathon builds."
+    alt = html.escape(
+        f"{NAME} — {CALLSIGN}. Full-stack web systems, constraint solvers, and hackathon builds.",
+        quote=True,
+    )
+    name = html.escape(NAME)
+    callsign = html.escape(CALLSIGN)
+    capability = html.escape(CAPABILITY)
+    footer = html.escape(FOOTER)
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="{alt}">
-<title>{NAME}</title>
+<title>{name}</title>
 <defs>
 <linearGradient id="fade" x1="0" x2="1">
 <stop offset="0" stop-color="{CYAN}" stop-opacity="0"/>
@@ -87,10 +95,10 @@ def build() -> str:
 <line x1="64" y1="286" x2="{W - 64}" y2="286" stroke="{HAIRLINE}" stroke-width="1"/>
 {lights()}
 <path class="trace" d="{trace_path()}" pathLength="1"/>
-<text x="64" y="94" font-family="{MONO}" font-size="14" letter-spacing="4.5" fill="{RED}">{CALLSIGN}</text>
-<text x="64" y="136" font-family="{MONO}" font-size="44" font-weight="700" fill="{WHITE}">{NAME}</text>
-<text x="64" y="184" font-family="{MONO}" font-size="15" letter-spacing="2.2" fill="{CYAN}">{CAPABILITY}</text>
-<text x="64" y="308" font-family="{MONO}" font-size="13" fill="{STEEL}">{FOOTER}</text>
+<text x="64" y="94" font-family="{MONO}" font-size="14" letter-spacing="4.5" fill="{RED}">{callsign}</text>
+<text x="64" y="136" font-family="{MONO}" font-size="44" font-weight="700" fill="{WHITE}">{name}</text>
+<text x="64" y="184" font-family="{MONO}" font-size="15" letter-spacing="2.2" fill="{CYAN}">{capability}</text>
+<text x="64" y="308" font-family="{MONO}" font-size="13" fill="{STEEL}">{footer}</text>
 </g>
 </svg>
 """
