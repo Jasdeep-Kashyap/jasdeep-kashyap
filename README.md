@@ -4,7 +4,7 @@
 
 **Full-Stack Developer · Applied ML Builder · BCA Undergrad**
 
-[**Portfolio**](https://jasdeep.infinityfree.io/) &nbsp;·&nbsp; [**Repositories**](https://github.com/Jasdeep-Kashyap?tab=repositories) &nbsp;·&nbsp; [**LinkedIn**](https://www.linkedin.com/in/jasdeep-kashyap-b478b8357) &nbsp;·&nbsp; [**GitHub**](https://github.com/Jasdeep-Kashyap)
+[**Repositories**](https://github.com/Jasdeep-Kashyap?tab=repositories) &nbsp;·&nbsp; [**LinkedIn**](https://www.linkedin.com/in/jasdeep-kashyap-b478b8357)
 
 </div>
 
@@ -122,6 +122,6 @@ frame the constraint → model the data → enforce rules server-side → ship a
 
 Always up for hackathons, full-stack systems, and applied ML builds — and always cheering **Forza Ferrari** on race weekends.
 
-[**Portfolio**](https://jasdeep.infinityfree.io/) &nbsp;·&nbsp; [**LinkedIn**](https://www.linkedin.com/in/jasdeep-kashyap-b478b8357) &nbsp;·&nbsp; [**Repositories**](https://github.com/Jasdeep-Kashyap?tab=repositories)
+[**LinkedIn**](https://www.linkedin.com/in/jasdeep-kashyap-b478b8357) &nbsp;·&nbsp; [**Repositories**](https://github.com/Jasdeep-Kashyap?tab=repositories)
 
 <sub>BCA Undergrad · Computer Science & Maritime Business</sub>
