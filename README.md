@@ -1,6 +1,8 @@
-<img src="./assets/hero.svg" width="100%" alt="Jasdeep Kashyap — Forza Ferrari, Full-Stack & ML. Production web systems, constraint solvers, and hackathon builds.">
-
 <div align="center">
+
+# Jasdeep Kashyap
+
+**Full-Stack Developer · Applied ML Builder · BCA Undergrad**
 
 [**Portfolio**](https://jasdeep.infinityfree.io/) &nbsp;·&nbsp; [**Repositories**](https://github.com/Jasdeep-Kashyap?tab=repositories) &nbsp;·&nbsp; [**LinkedIn**](https://www.linkedin.com/in/jasdeep-kashyap-b478b8357) &nbsp;·&nbsp; [**GitHub**](https://github.com/Jasdeep-Kashyap)
 
